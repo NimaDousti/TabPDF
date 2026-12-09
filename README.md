@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/icon.png" alt="TabPDF Logo" width="96" height="96" />
+  <img src="icon.png" alt="TabPDF Logo" width="96" height="96" />
   <h1>TabPDF</h1>
   <p><strong>Next-Generation Multi-Document Reader, Study Studio & Live Teaching Workspace for Windows</strong></p>
   <p><em>PDF · Word (.docx) · Markdown (.md) · Plain Text (.txt) — Bilingual (English LTR & Persian RTL)</em></p>
