@@ -12,11 +12,11 @@
   </p>
 
   <p>
-    <a href="https://github.com/NimaDousti/TabPDF/releases/download/v1.0.0/TabPDF-Setup-1.0.0.exe">
+    <a href="https://github.com/NimaDousti/TabPDF/releases/latest/download/TabPDF-Setup-1.0.0.exe">
       <img src="https://img.shields.io/badge/Download-Windows%20Installer%20(Setup)-0ea5e9?style=for-the-badge&logo=windows" alt="Download Installer" />
     </a>
     &nbsp;
-    <a href="https://github.com/NimaDousti/TabPDF/releases/download/v1.0.0/TabPDF-1.0.0-Portable.exe">
+    <a href="https://github.com/NimaDousti/TabPDF/releases/latest/download/TabPDF-1.0.0-Portable.exe">
       <img src="https://img.shields.io/badge/Download-Portable%20Single%20.EXE-10b981?style=for-the-badge&logo=windows" alt="Download Portable" />
     </a>
   </p>
